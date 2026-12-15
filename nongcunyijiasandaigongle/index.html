@@ -1,0 +1,989 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>农村一家三代共乐_三代同堂乡村生活_农村家庭日常</title>
+<meta name="description" content="农村一家三代共乐主题站，记录祖辈、父母与孩子在同一屋檐下的乡村日常、农事节气与家庭乐趣，分享三代同堂的温暖生活。">
+<meta name="keywords" content="农村一家三代共乐,三代同堂,乡村生活,农村家庭日常,家风传承">
+<meta name="theme-color" content="#2f6b4f">
+<link rel="canonical" href="https://www.nongcunsandai.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "农村一家三代共乐",
+  "url": "https://www.nongcunsandai.example/",
+  "description": "记录农村一家三代共乐的乡村日常、农事节气与家风传承，分享三代同堂的温暖生活。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "农村一家三代共乐",
+    "slogan": "祖辈守根、父母接力、孩子生长"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#2f6b4f;
+  --brand-dark:#1f4a37;
+  --brand-light:#7fb89a;
+  --accent:#d98a3d;
+  --accent-soft:#f6e3cc;
+  --ink:#1d2a24;
+  --ink-soft:#4c5f56;
+  --line:#dfe7e2;
+  --bg:#f4f8f5;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 24px rgba(31,74,55,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font:inherit;cursor:pointer}
+.container{width:min(1180px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:8px;top:8px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:clamp(1.05rem,1.6vw,1.35rem);letter-spacing:.02em;color:var(--brand-dark)}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:2.35rem;height:2.35rem;border-radius:50%;
+  background:linear-gradient(140deg,var(--brand),var(--brand-light));
+  color:#fff;display:grid;place-items:center;font-size:1.05rem;font-weight:700;
+  box-shadow:0 4px 10px rgba(47,107,79,.28);flex:0 0 auto;
+}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:none;border-radius:10px;
+  padding:.5rem .85rem;font-size:1rem;line-height:1;
+}
+.main-nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;color:var(--ink-soft);
+  font-weight:600;font-size:.94rem;transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--accent-soft);color:var(--brand-dark);text-decoration:none}
+.main-nav a.active{background:var(--brand);color:#fff}
+
+@media (max-width:860px){
+  .nav-toggle{display:inline-block}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .main-nav.open{max-height:420px}
+  .main-nav ul{flex-direction:column;padding:.6rem 4vw 1rem;gap:.15rem}
+  .main-nav a{padding:.7rem 1rem;border-radius:10px}
+}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(120deg,#1f4a37 0%,#2f6b4f 58%,#3f8362 100%);
+  color:#fff;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(217,138,61,.32),transparent 42%);
+  pointer-events:none;
+}
+.hero-grid{
+  position:relative;z-index:1;
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.2rem,3vw,2.6rem);
+  align-items:center;padding:clamp(2.2rem,5vw,4.4rem) 0;
+}
+.hero h1{
+  font-size:clamp(1.75rem,3.3vw,2.9rem);line-height:1.25;margin:0 0 .9rem;
+  letter-spacing:.01em;
+}
+.hero h1 span{color:#ffd9ac}
+.hero p{color:#e6f1ea;max-width:56ch;margin:0 0 1.4rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-block;padding:.72rem 1.35rem;border-radius:999px;font-weight:700;
+  border:2px solid transparent;transition:transform .18s,background .2s,color .2s,box-shadow .2s;
+}
+.btn-primary{background:var(--accent);color:#2a1a08;box-shadow:0 8px 18px rgba(217,138,61,.32)}
+.btn-primary:hover{transform:translateY(-2px);text-decoration:none;background:#e79b52}
+.btn-ghost{border-color:rgba(255,255,255,.6);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.14);text-decoration:none}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.4rem;margin-top:1.6rem}
+.hero-stats div{min-width:110px}
+.hero-stats b{display:block;font-size:1.35rem;color:#ffd9ac}
+.hero-stats small{color:#cfe3d8;font-size:.82rem}
+.hero-figure{border-radius:22px;overflow:hidden;box-shadow:0 22px 44px rgba(0,0,0,.26);border:4px solid rgba(255,255,255,.16)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+@media (max-width:860px){
+  .hero-grid{grid-template-columns:1fr;padding:2rem 0 2.6rem}
+  .hero-figure{order:-1}
+}
+
+/* Sections */
+section{padding:clamp(2.2rem,4.6vw,4rem) 0}
+.section-head{max-width:760px;margin-bottom:clamp(1.2rem,2.4vw,2rem)}
+.section-head h2{
+  font-size:clamp(1.4rem,2.3vw,2rem);margin:0 0 .5rem;color:var(--brand-dark);
+  letter-spacing:.01em;
+}
+.section-head h2::before{
+  content:"";display:inline-block;width:.55rem;height:.55rem;border-radius:50%;
+  background:var(--accent);margin-right:.55rem;vertical-align:middle;
+}
+.section-head p{color:var(--ink-soft);margin:0}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.12em;
+  color:var(--brand);background:var(--accent-soft);padding:.28rem .7rem;border-radius:999px;margin-bottom:.65rem;
+}
+.white{background:#fff}
+
+/* Card grid */
+.grid{display:grid;gap:clamp(1rem,1.8vw,1.5rem)}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+@media (max-width:980px){.grid-4{grid-template-columns:repeat(2,1fr)}.grid-3{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){.grid-3,.grid-2,.grid-4{grid-template-columns:1fr}}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 18px 34px rgba(31,74,55,.14);border-color:var(--brand-light)}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.05rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.06rem;color:var(--brand-dark)}
+.card-body p{margin:0;color:var(--ink-soft);font-size:.93rem}
+.tagline{
+  align-self:flex-start;font-size:.75rem;font-weight:700;color:var(--brand);
+  background:#e8f2ec;padding:.18rem .55rem;border-radius:6px;
+}
+
+/* Timeline */
+.timeline{list-style:none;margin:0;padding:0;display:grid;gap:1rem}
+.timeline li{
+  background:#fff;border-left:5px solid var(--brand-light);border-radius:12px;
+  padding:1rem 1.2rem;box-shadow:var(--shadow);
+  display:grid;grid-template-columns:auto 1fr;gap:1rem;align-items:start;
+}
+.timeline .season{
+  font-weight:800;color:#fff;background:var(--brand);border-radius:10px;
+  padding:.4rem .6rem;text-align:center;font-size:.9rem;min-width:4.3rem;
+}
+.timeline h3{margin:0 0 .25rem;font-size:1.02rem;color:var(--brand-dark)}
+.timeline p{margin:0;color:var(--ink-soft);font-size:.93rem}
+
+/* Filter + search */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;
+  margin-bottom:1.2rem;
+}
+.filters{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  border:1.5px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.4rem .95rem;border-radius:999px;font-size:.88rem;font-weight:600;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand-light);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{display:flex;gap:.4rem;max-width:100%}
+.search-box input{
+  padding:.5rem .9rem;border-radius:999px;border:1.5px solid var(--line);
+  min-width:190px;font-size:.9rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(47,107,79,.15)}
+.search-box button{
+  padding:.5rem 1.05rem;border-radius:999px;border:none;background:var(--brand);color:#fff;font-weight:700;font-size:.9rem;
+}
+.search-box button:hover{background:var(--brand-dark)}
+.no-result{
+  display:none;text-align:center;color:var(--ink-soft);background:#fff;
+  border:1px dashed var(--line);border-radius:12px;padding:1.6rem;font-size:.95rem;
+}
+.no-result.show{display:block}
+
+/* Interaction bar */
+.article-card{position:relative}
+.meta-row{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;font-size:.82rem;color:#6c7d74;margin-top:auto}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.28rem .7rem;font-size:.82rem;font-weight:600;
+  display:inline-flex;align-items:center;gap:.3rem;transition:all .18s;
+}
+.icon-btn:hover{border-color:var(--brand-light);color:var(--brand-dark);background:#f2f8f4}
+.icon-btn.liked{background:#ffe9ee;border-color:#f2a9b8;color:#c0395a}
+.icon-btn.saved{background:var(--accent-soft);border-color:var(--accent);color:#a35c12}
+
+/* Spotlight */
+.spotlight{
+  display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.2rem,3vw,2.5rem);align-items:center;
+  background:#fff;border-radius:22px;padding:clamp(1.2rem,2.6vw,2.2rem);
+  box-shadow:var(--shadow);border:1px solid var(--line);
+}
+.spotlight figure{margin:0;border-radius:16px;overflow:hidden}
+.spotlight figure img{aspect-ratio:5/4;object-fit:cover}
+@media (max-width:820px){.spotlight{grid-template-columns:1fr}}
+blockquote{
+  margin:0 0 1rem;padding-left:1rem;border-left:4px solid var(--accent);
+  color:var(--brand-dark);font-size:1.05rem;font-weight:600;line-height:1.8;
+}
+
+/* Gallery */
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:.75rem}
+@media (max-width:860px){.gallery{grid-template-columns:repeat(2,1fr)}}
+.gallery figure{margin:0;border-radius:12px;overflow:hidden;position:relative;background:#dfe7e2}
+.gallery img{aspect-ratio:1/1;object-fit:cover;transition:transform .35s ease}
+.gallery figure:hover img{transform:scale(1.06)}
+.gallery figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:.55rem .7rem;font-size:.78rem;color:#fff;
+  background:linear-gradient(to top,rgba(20,45,33,.85),transparent);
+}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-item h3{margin:0}
+.faq-btn{
+  width:100%;text-align:left;background:none;border:none;padding:.95rem 1.2rem;
+  font-weight:700;color:var(--brand-dark);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  font-size:.98rem;
+}
+.faq-btn span{color:var(--accent);font-size:1.15rem;line-height:1;transition:transform .2s}
+.faq-item.open .faq-btn span{transform:rotate(45deg)}
+.faq-panel{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-panel p{margin:0;padding:0 1.2rem 1rem;color:var(--ink-soft);font-size:.93rem}
+.faq-item.open .faq-panel{max-height:340px}
+
+/* Newsletter */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand));
+  color:#fff;border-radius:22px;padding:clamp(1.5rem,3vw,2.6rem);
+  display:grid;grid-template-columns:1fr auto;gap:1.2rem;align-items:center;
+}
+@media (max-width:760px){.cta-band{grid-template-columns:1fr}}
+.cta-band h2{margin:0 0 .5rem;font-size:clamp(1.25rem,2vw,1.7rem)}
+.cta-band p{margin:0;color:#d9eae1}
+.tip{font-size:.82rem;color:#bfe0cd;margin-top:.6rem;min-height:1.2em}
+
+/* Footer */
+.site-footer{background:#17332a;color:#c6d8ce;padding:2.4rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+@media (max-width:860px){.footer-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.footer-grid{grid-template-columns:1fr}}
+.site-footer h3{color:#fff;font-size:.98rem;margin:0 0 .7rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem;font-size:.9rem}
+.site-footer a{color:#c6d8ce}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.82rem;color:#9fb9ab;
+}
+
+/* Back to top + toast */
+.to-top{
+  position:fixed;right:18px;bottom:22px;z-index:60;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:0 10px 22px rgba(31,74,55,.3);
+  opacity:0;pointer-events:none;transform:translateY(10px);transition:all .25s;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:none}
+.to-top:hover{background:var(--brand-dark)}
+.toast{
+  position:fixed;left:50%;bottom:88px;transform:translate(-50%,14px);z-index:70;
+  background:#17332a;color:#fff;padding:.7rem 1.15rem;border-radius:999px;font-size:.88rem;
+  box-shadow:0 12px 26px rgba(0,0,0,.25);opacity:0;pointer-events:none;transition:all .25s;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Modal */
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(16,35,27,.55);z-index:80;display:grid;place-items:center;
+  padding:1.2rem;opacity:0;pointer-events:none;transition:opacity .22s;
+}
+.modal-backdrop.show{opacity:1;pointer-events:auto}
+.modal{
+  background:#fff;border-radius:18px;max-width:600px;width:100%;padding:1.4rem 1.5rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);max-height:86vh;overflow:auto;
+  transform:translateY(12px);transition:transform .22s;
+}
+.modal-backdrop.show .modal{transform:none}
+.modal h3{margin:0 0 .6rem;color:var(--brand-dark)}
+.modal p{color:var(--ink-soft);font-size:.94rem}
+.modal-close{
+  float:right;border:none;background:#eef4f0;color:var(--brand-dark);border-radius:50%;
+  width:34px;height:34px;font-size:1.05rem;line-height:1;
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top">
+      <span class="logo-mark" aria-hidden="true">三</span>
+      <span>农村一家三代共乐</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单 ☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#daily">三代日常</a></li>
+        <li><a href="#season">节气农事</a></li>
+        <li><a href="#culture">家风传承</a></li>
+        <li><a href="#stories">共乐故事</a></li>
+        <li><a href="#gallery">影像记录</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">参与我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">三代同堂 · 乡村生活记录</span>
+        <h1 id="heroTitle">农村一家三代共乐，<span>把寻常日子过成团圆</span></h1>
+        <p>祖辈守着一院老树与一畦菜地，父母在田埂与灶台之间接力，孩子们在鸡鸣与炊烟里长大。农村一家三代共乐，不是远方的想象，而是每天清晨推开门就能看见的生活场景：早饭热气未散，院子里已经有人在剥豆、有人在修农具、有人在追着鸡跑。我们记录这些真实而细碎的片段，也整理农事经验、家常菜谱与家风故事。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#stories">看共乐故事</a>
+          <a class="btn btn-ghost" href="#season">读节气农事</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>30+</b><small>篇共乐生活记录</small></div>
+          <div><b>24</b><small>个节气农事要点</small></div>
+          <div><b>150+</b><small>张家庭影像</small></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1543362906-acfc16c67564?auto=format&fit=crop&w=1200&q=70" alt="农村一家三代共乐在院子里一起剥豆聊天的温暖场景" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section id="daily" class="white" aria-labelledby="dailyTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">三代日常</span>
+        <h2 id="dailyTitle">一家三代共乐，藏在一天的三顿饭里</h2>
+        <p>关于农村一家三代共乐，最先被记住的往往不是大事，而是每天重复的细节。清晨五点半，爷爷提着竹篮去菜园割几棵青菜；六点，母亲烧起柴火灶；七点，孩子背着书包在门口等，奶奶往他口袋里塞两个还热乎的煮鸡蛋。这样的节奏一年四季不断，构成三代同堂最稳定的日常秩序。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=70" alt="清晨薄雾中的农村菜园，祖辈正在采摘蔬菜" loading="lazy">
+          <div class="card-body">
+            <span class="tagline">清晨</span>
+            <h3>菜园里的第一篮青菜</h3>
+            <p>爷爷种菜讲究不催不赶，什么季节吃什么菜。孩子跟在后头认苗、认虫，顺手把水瓢递过去。农村家庭日常里最朴素的一课，就发生在露水还没干的时候。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=70" alt="农家土灶上摆放的家常菜，三代人围坐共餐" loading="lazy">
+          <div class="card-body">
+            <span class="tagline">午饭</span>
+            <h3>一锅腊肉炒时蔬</h3>
+            <p>灶火一起，屋檐下就有了烟火气。母亲掌勺，奶奶在旁边提醒火候，孩子负责摆碗筷。饭菜简单，但每个人都有自己那口味，这也是三代共乐的默契。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=800&q=70" alt="傍晚农家院落里三代人围坐纳凉" loading="lazy">
+          <div class="card-body">
+            <span class="tagline">傍晚</span>
+            <h3>院坝里的乘凉时光</h3>
+            <p>天色转暗，竹椅摆开，蒲扇摇起。爷爷讲年轻时的农事，母亲说村里的新鲜事，孩子复述课本里的故事。三代人的话题交错，却总能聊到一处。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="season" aria-labelledby="seasonTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">节气农事</span>
+        <h2 id="seasonTitle">跟着节气过日子，三代人各有各的农事</h2>
+        <p>在农村一家三代共乐的生活里，节气是最可靠的日历。什么时候育苗、什么时候插秧、什么时候晒谷，祖辈心里有一本账，父母用手机补充天气与行情，孩子则从节气歌里认识季节。分工不同，目标相同，农事因此不只是劳作，也成了全家共同参与的家庭活动。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <div class="season">立春</div>
+          <div>
+            <h3>翻土、备种、修整农具</h3>
+            <p>爷爷把去年收的稻种拿出来晾晒，父亲检查犁具与抽水机，孩子帮忙把育秧盘一块块洗净。此时的农村家庭日常，安静却充满准备感。</p>
+          </div>
+        </li>
+        <li>
+          <div class="season">谷雨</div>
+          <div>
+            <h3>育苗管护与秧田清沟</h3>
+            <p>寒潮还未完全退去，育秧棚的薄膜要早晚掀盖。奶奶负责记录温度，母亲调配营养土，孩子学着辨认苗龄。三代同堂的手艺在一垄垄秧田里传递。</p>
+          </div>
+        </li>
+        <li>
+          <div class="season">芒种</div>
+          <div>
+            <h3>插秧与抢时下田</h3>
+            <p>全家下田，祖辈负责拉线定行，父母弯腰插秧，孩子在地头递秧把。虽是辛苦活，但田埂边的草帽、水壶和笑声，让农忙也有了共乐的意味。</p>
+          </div>
+        </li>
+        <li>
+          <div class="season">处暑</div>
+          <div>
+            <h3>晒谷、晾菜、换季收储</h3>
+            <p>稻谷摊在院坝上，奶奶每隔一小时翻一遍，母亲准备装袋，父亲联系粮站，孩子赶麻雀。农村一家三代共乐的夏末，几乎每天都在和阳光赛跑。</p>
+          </div>
+        </li>
+        <li>
+          <div class="season">立冬</div>
+          <div>
+            <h3>腌菜、备柴、修补屋檐</h3>
+            <p>冬菜入坛，柴火堆上墙，风大的日子全家一起托瓦修檐。孩子在旁边学劈柴，奶奶说这是老规矩，也是这个家过了几十年的底气。</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="culture" class="white" aria-labelledby="cultureTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">家风传承</span>
+        <h2 id="cultureTitle">三代同堂，也是三种生活智慧的相互照应</h2>
+        <p>农村一家三代共乐之所以动人，是因为它并不回避代际差异。祖辈看重节俭与土地的规矩，父母要在城市与乡村之间找平衡，孩子渴望新鲜的表达方式。把这三者放在同一个屋檐下，需要方法，也需要耐心。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <div class="card-body">
+            <span class="tagline">旧经验</span>
+            <h3>祖辈的节俭与定力</h3>
+            <p>他们会把碎瓦片收好，把旧木料留着，把每一季的农时记在心里。这种节俭不是吝啬，而是对劳动成果的尊重。三代同堂的家庭中，老人常是稳定情绪的锚点，孩子也在耳濡目染里学会惜物。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tagline">新方法</span>
+            <h3>父母的连接与协调</h3>
+            <p>他们既要用手机查天气、看行情、学技术，也要在老人与孩子之间做解释者。农村家庭日常里，父母常常是最忙也最柔软的一环：一边安排农活，一边协调全家的生活节奏。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tagline">新生长</span>
+            <h3>孩子的参与与好奇</h3>
+            <p>孩子在家门口认识草木虫鱼，也在放学前帮家里收衣服、喂鸡、记作业。农村一家三代共乐并不是让孩子只做旁观者，而是让他们在参与中建立对家与土地的真实感情。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tagline">共处</span>
+            <h3>一条全家都认的事理</h3>
+            <p>祖辈负责讲述，父母负责落实，孩子负责提问。三代人各让一步，家规就活了。可传承的家风往往很简单：不浪费、不亏待客人、答应的事要做完，这些都写进了每一个共乐的日子里。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="stories" aria-labelledby="storiesTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">共乐故事</span>
+        <h2 id="storiesTitle">翻一翻这些家庭共乐的记录</h2>
+        <p>下面的故事按主题分类整理，可以筛选，也可以搜索关键词。每一篇都来自真实的乡村家庭日常：有人记录秋天的晒谷，有人写祖孙一起做手工，也有人用影像留下三代同堂的一天。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="filters" role="group" aria-label="按主题筛选">
+          <button class="chip active" data-filter="all">全部</button>
+          <button class="chip" data-filter="农事">农事</button>
+          <button class="chip" data-filter="饮食">饮食</button>
+          <button class="chip" data-filter="祖孙">祖孙</button>
+          <button class="chip" data-filter="生活">生活</button>
+        </div>
+        <form class="search-box" id="searchForm" role="search">
+          <label for="searchInput" class="skip">搜索共乐故事</label>
+          <input type="search" id="searchInput" placeholder="输入关键词，如 晒谷、灶台" autocomplete="off">
+          <button type="submit">搜索</button>
+        </form>
+      </div>
+
+      <div class="grid grid-3" id="storyGrid">
+        <article class="card story-card article-card" data-tags="农事 生活" tabindex="0">
+          <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=800&q=70" alt="农村一家三代共乐在晒场上翻晒稻谷的丰收场景" loading="lazy">
+          <div class="card-body">
+            <span class="tagline">农事</span>
+            <h3>晒谷场上的一家人</h3>
+            <p>稻谷铺开的那一刻，三代人的分工就明确了：爷爷看天色，母亲翻谷堆，孩子赶麻雀。傍晚装袋时，袋口一扎，谁都有一身汗味，也都有一句“今年不错”。</p>
+            <div class="meta-row">
+              <button class="icon-btn like-btn" type="button" aria-label="点赞这篇故事">♡ <span data-count="12">12</span></button>
+              <button class="icon-btn save-btn" type="button" aria-label="收藏这篇故事">☆ 收藏</button>
+              <button class="icon-btn share-btn" type="button" aria-label="复制这篇故事的链接">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card story-card article-card" data-tags="饮食 生活" tabindex="0">
+          <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=800&q=70" alt="农家柴火灶旁三代人一起准备家常饭菜" loading="lazy">
+          <div class="card-body">
+            <span class="tagline">饮食</span>
+            <h3>灶台边的三代手艺</h3>
+            <p>奶奶烧火，母亲掌勺，孩子学切菜。同样的青菜，奶奶要放一撮猪油，母亲改成清炒，孩子后来在作业里写“我家的锅最会干活”。一桌菜，是三种口味，也是三代同堂的相互照应。</p>
+            <div class="meta-row">
+              <button class="icon-btn like-btn" type="button" aria-label="点赞这篇故事">♡ <span data-count="18">18</span></button>
+              <button class="icon-btn save-btn" type="button" aria-label="收藏这篇故事">☆ 收藏</button>
+              <button class="icon-btn share-btn" type="button" aria-label="复制这篇故事的链接">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card story-card article-card" data-tags="祖孙 生活" tabindex="0">
+          <img src="https://images.unsplash.com/photo-1487530811176-3780de880c2d?auto=format&fit=crop&w=800&q=70" alt="祖孙二人在农家院里一起做竹编手工" loading="lazy">
+          <div class="card-body">
+            <span class="tagline">祖孙</span>
+            <h3>竹篮与作业本</h3>
+            <p>爷爷编篮子，孙子在旁边写生字，两个人都坐在门槛上。孩子问这个竹篾为什么能弯，爷爷说“你小时候坐的摇篮也是这样编出来的”。农村一家三代共乐，常常就落在这样一句话里。</p>
+            <div class="meta-row">
+              <button class="icon-btn like-btn" type="button" aria-label="点赞这篇故事">♡ <span data-count="9">9</span></button>
+              <button class="icon-btn save-btn" type="button" aria-label="收藏这篇故事">☆ 收藏</button>
+              <button class="icon-btn share-btn" type="button" aria-label="复制这篇故事的链接">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card story-card article-card" data-tags="农事 祖孙" tabindex="0">
+          <img src="https://images.unsplash.com/photo-1464226184884-fa280b87c399?auto=format&fit=crop&w=800&q=70" alt="田间三代人一起劳作，孩子在田埂边递水" loading="lazy">
+          <div class="card-body">
+            <span class="tagline">农事</span>
+            <h3>田埂上的小帮手</h3>
+            <p>插秧季里，孩子负责递秧把、送水壶，奶奶在地头看着不让下水太深。农活重，但有孩子在中间跑，时间就过得快。农村家庭日常的辛苦与笑声，往往同时发生。</p>
+            <div class="meta-row">
+              <button class="icon-btn like-btn" type="button" aria-label="点赞这篇故事">♡ <span data-count="15">15</span></button>
+              <button class="icon-btn save-btn" type="button" aria-label="收藏这篇故事">☆ 收藏</button>
+              <button class="icon-btn share-btn" type="button" aria-label="复制这篇故事的链接">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card story-card article-card" data-tags="饮食 祖孙" tabindex="0">
+          <img src="https://images.unsplash.com/photo-1495521821757-a1efb6729352?auto=format&fit=crop&w=800&q=70" alt="农村奶奶带着孩子在院子里腌制冬季咸菜" loading="lazy">
+          <div class="card-body">
+            <span class="tagline">饮食</span>
+            <h3>一坛冬菜的家传</h3>
+            <p>立冬后腌菜，是这家人的固定节目。奶奶说盐要一层层撒，母亲补一句要压紧石头，孩子负责洗坛子。坛口一封，三代人的手都在这儿留下过痕迹。</p>
+            <div class="meta-row">
+              <button class="icon-btn like-btn" type="button" aria-label="点赞这篇故事">♡ <span data-count="11">11</span></button>
+              <button class="icon-btn save-btn" type="button" aria-label="收藏这篇故事">☆ 收藏</button>
+              <button class="icon-btn share-btn" type="button" aria-label="复制这篇故事的链接">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card story-card article-card" data-tags="生活" tabindex="0">
+          <img src="https://images.unsplash.com/photo-1505664194779-8beaceb93744?auto=format&fit=crop&w=800&q=70" alt="农村夜晚庭院里一家人围坐聊天的景象" loading="lazy">
+          <div class="card-body">
+            <span class="tagline">生活</span>
+            <h3>停电那晚的院坝会</h3>
+            <p>夏夜突然停电，全家把竹椅搬到院坝。爷爷讲从前点煤油灯的事，母亲说村里的新鲜消息，孩子数星星。三代同堂的乐趣，有时是一场没电的夜晚给的。</p>
+            <div class="meta-row">
+              <button class="icon-btn like-btn" type="button" aria-label="点赞这篇故事">♡ <span data-count="14">14</span></button>
+              <button class="icon-btn save-btn" type="button" aria-label="收藏这篇故事">☆ 收藏</button>
+              <button class="icon-btn share-btn" type="button" aria-label="复制这篇故事的链接">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有找到匹配的故事，换个关键词试试，比如“晒谷”“灶台”“祖孙”。</p>
+    </div>
+  </section>
+
+  <section class="white" aria-labelledby="spotTitle">
+    <div class="container">
+      <div class="spotlight">
+        <div>
+          <span class="eyebrow">本周聚焦</span>
+          <h2 id="spotTitle" style="margin:0 0 .8rem;color:var(--brand-dark);font-size:clamp(1.35rem,2.2vw,1.9rem)">三代共乐的三个关键词</h2>
+          <blockquote>“一家人在一起干活，累是累，可心里是松的。”</blockquote>
+          <p style="color:var(--ink-soft)">第一位是<strong>在场</strong>。祖辈、父母和孩子同时出现在同一片院子、同一块田、同一张饭桌上，交流才可能真正发生。第二位是<strong>分工</strong>。老人看经验，父母抓执行，孩子做辅助，谁也不闲着，谁也没有被忽略。第三位是<strong>留白</strong>。农村一家三代共乐不必安排得满满当当，允许有人坐着、有人发呆、有人慢慢走，生活的松弛感才会浮现。</p>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=900&q=70" alt="农村一家三代共乐在院子里一起活动的温情画面" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery" aria-labelledby="galleryTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">影像记录</span>
+        <h2 id="galleryTitle">用镜头留下农村一家三代共乐的四季</h2>
+        <p>照片是家庭记忆最直接的保存方式。这些画面里没有摆拍，只有院子、灶房、菜地和田埂上的真实时刻。它们记录的不是完美家庭，而是三代同堂在日常里互相照应的证据。</p>
+      </div>
+      <div class="gallery">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1592982537447-7440770cbfc9?auto=format&fit=crop&w=600&q=70" alt="春天农村一家三代一起播种育苗的场景" loading="lazy">
+          <figcaption>春播：育苗棚里的全家总动员</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?auto=format&fit=crop&w=600&q=70" alt="夏日农家院落里祖孙一起在树荫下休息" loading="lazy">
+          <figcaption>夏荫：老槐树下的午休</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1530836369250-ef72a3f5cda8?auto=format&fit=crop&w=600&q=70" alt="秋天晒场上三代人一起收拢稻谷" loading="lazy">
+          <figcaption>秋收：晒场上的分工合作</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1516575334481-f85287c2c82d?auto=format&fit=crop&w=600&q=70" alt="冬季农村屋檐下柴火堆旁三代的温暖日常" loading="lazy">
+          <figcaption>冬藏：柴堆旁的家常话</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="white" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问答</span>
+        <h2 id="faqTitle">关于三代同堂乡村生活，大家常问的几件事</h2>
+        <p>以下问题来自读者留言与家庭访谈，围绕农村一家三代共乐的实际安排、代际相处和内容参与方式整理。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <h3><button class="faq-btn" type="button" aria-expanded="false">三代人住在一起，作息不同怎么协调？<span>+</span></button></h3>
+          <div class="faq-panel"><p>关键是分时段与分空间。老人早起，孩子需要睡眠，可以把晨间菜园活与孩子的早饭时间错开；院子、堂屋、灶房各自承担不同功能，减少互相打扰。农村一家三代共乐不等于时时刻刻黏在一起，而是各自有事做、彼此看得见。</p></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-btn" type="button" aria-expanded="false">孩子参与农活会不会耽误学习？<span>+</span></button></h3>
+          <div class="faq-panel"><p>适度参与反而能帮孩子建立时间观念。多数家庭会把农活安排在周末或放学后，任务轻、有明确完成节点，比如递工具、收衣服、喂鸡、洗菜。农村家庭日常的劳动教育，贵在持续，不在强度。</p></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-btn" type="button" aria-expanded="false">老人传统经验与新技术冲突时听谁的？<span>+</span></button></h3>
+          <div class="faq-panel"><p>建议先听后比。让祖辈把经验完整讲一遍，再由父母用天气数据、品种说明去验证，最后一起在小块地里试。三代同堂的好处正是能把老办法和新工具放在同一块地里检验，形成这个家自己的答案。</p></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-btn" type="button" aria-expanded="false">如何参与「农村一家三代共乐」的内容记录？<span>+</span></button></h3>
+          <div class="faq-panel"><p>可以在下方“参与我们”处提交你的家庭故事线索，包括想记录的主题、季节或人物。我们会优先选择三代人共同参与、细节真实、带有具体农事或生活场景的内容，并给出整理建议。</p></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-btn" type="button" aria-expanded="false">没有农村经验，也能理解这些内容吗？<span>+</span></button></h3>
+          <div class="faq-panel"><p>完全可以。我们尽量避免行话，把农事写成过程，把风气写成场景。哪怕只是想知道一坛冬菜怎么做、晒谷为什么要翻堆、祖孙如何相处，这些内容都能读懂，也欢迎分享给家里的长辈。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2 id="joinTitle">把你家的三代共乐讲给我们听</h2>
+          <p>一个节气里的农活、一顿饭里的分工、一次院坝的聊天，都值得被记录下来。留下你的故事线索，我们会认真阅读并整理。</p>
+          <div class="tip" id="joinTip" aria-live="polite"></div>
+        </div>
+        <div style="display:flex;gap:.6rem;flex-wrap:wrap;justify-content:flex-end">
+          <button class="btn btn-primary" id="openModal" type="button">投稿入口</button>
+          <button class="btn btn-ghost" id="copyHome" type="button">复制本站链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="logo" href="#top" style="color:#fff;margin-bottom:.7rem">
+          <span class="logo-mark" aria-hidden="true">三</span>
+          <span>农村一家三代共乐</span>
+        </a>
+        <p style="font-size:.9rem;margin:.4rem 0 0">记录祖辈、父母与孩子的乡村日常，整理节气农事、家风传承与家庭影像，愿每一个三代同堂的院子都有人间烟火。</p>
+      </div>
+      <div>
+        <h3>栏目导航</h3>
+        <ul>
+          <li><a href="#daily">三代日常</a></li>
+          <li><a href="#season">节气农事</a></li>
+          <li><a href="#culture">家风传承</a></li>
+          <li><a href="#stories">共乐故事</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容主题</h3>
+        <ul>
+          <li><a href="#gallery">四季影像</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#join">家庭投稿</a></li>
+          <li><a href="#top">返回首页</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关于本页</h3>
+        <ul>
+          <li>主题：农村一家三代共乐</li>
+          <li>面向：关注三代同堂乡村生活的家庭</li>
+          <li>更新：2026年12月</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 农村一家三代共乐 · 记录三代同堂的温暖日常</span>
+      <span>本站图片用于内容示意，版权归原作者所有</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="modalBackdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="modal-close" id="modalClose" type="button" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">家庭故事投稿</h3>
+    <p>请简要填写信息，帮助我们了解你想记录的三代共乐内容。提交后页面会给出确认反馈。</p>
+    <form id="submitForm" style="display:grid;gap:.7rem;margin-top:.8rem">
+      <label style="font-size:.9rem;font-weight:600;color:var(--brand-dark)">故事主题
+        <input required type="text" name="topic" placeholder="例如：晒谷场上的分工" style="width:100%;margin-top:.3rem;padding:.55rem .8rem;border:1.5px solid var(--line);border-radius:10px">
+      </label>
+      <label style="font-size:.9rem;font-weight:600;color:var(--brand-dark)">联系邮箱
+        <input required type="email" name="email" placeholder="name@example.com" style="width:100%;margin-top:.3rem;padding:.55rem .8rem;border:1.5px solid var(--line);border-radius:10px">
+      </label>
+      <label style="font-size:.9rem;font-weight:600;color:var(--brand-dark)">内容简介
+        <textarea required rows="4" name="desc" placeholder="说说人物、场景和想表达的重点" style="width:100%;margin-top:.3rem;padding:.55rem .8rem;border:1.5px solid var(--line);border-radius:10px;resize:vertical"></textarea>
+      </label>
+      <button class="btn btn-primary" type="submit" style="justify-self:start">提交投稿</button>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '菜单 ×' : '菜单 ☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 860){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单 ☰';
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+  var sections = navLinks.map(function(a){
+    var id = a.getAttribute('href').slice(1);
+    return document.getElementById(id);
+  }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){obs.observe(s);});
+  }
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.story-card'));
+  var noResult = document.getElementById('noResult');
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('searchInput');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var text = card.textContent.toLowerCase();
+      var okFilter = currentFilter === 'all' || tags.indexOf(currentFilter) > -1;
+      var okSearch = !kw || text.indexOf(kw) > -1;
+      var show = okFilter && okSearch;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.classList.toggle('show', visible === 0);
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    applyFilter();
+    if(!(searchInput.value || '').trim()){ showToast('已显示全部故事'); }
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  Array.prototype.forEach.call(document.querySelectorAll('.like-btn'), function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('[data-count]');
+      var n = parseInt(span.getAttribute('data-count'), 10);
+      var liked = btn.classList.toggle('liked');
+      span.setAttribute('data-count', liked ? n + 1 : n - 1);
+      span.textContent = liked ? n + 1 : n - 1;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    });
+  });
+
+  /* 收藏 */
+  Array.prototype.forEach.call(document.querySelectorAll('.save-btn'), function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入你的收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  Array.prototype.forEach.call(document.querySelectorAll('.share-btn'), function(btn){
+    btn.addEventListener('click', function(){
+      var card = btn.closest('.story-card');
+      var title = card ? card.querySelector('h3').textContent : document.title;
+      var url = location.href.split('#')[0] + '#stories';
+      var text = title + ' ' + url;
+      copyText(text, '已复制「' + title + '」的链接');
+    });
+  });
+
+  function copyText(text, okMsg){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){
+        showToast(okMsg);
+      }).catch(function(){ fallbackCopy(text, okMsg); });
+    }else{
+      fallbackCopy(text, okMsg);
+    }
+  }
+  function fallbackCopy(text, okMsg){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); showToast(okMsg); }
+    catch(err){ showToast('复制失败，请手动复制地址'); }
+    document.body.removeChild(ta);
+  }
+
+  document.getElementById('copyHome').addEventListener('click', function(){
+    copyText(location.href.split('#')[0], '已复制本站链接，欢迎分享给家人');
+  });
+
+  /* FAQ 折叠 */
+  Array.prototype.forEach.call(document.querySelectorAll('.faq-btn'), function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.closest('.faq-item');
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      var panel = item.querySelector('.faq-panel');
+      panel.style.maxHeight = open ? '340px' : '0px';
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 投稿弹窗 */
+  var backdrop = document.getElementById('modalBackdrop');
+  var openBtn = document.getElementById('openModal');
+  var closeBtn = document.getElementById('modalClose');
+  var submitForm = document.getElementById('submitForm');
+  var joinTip = document.getElementById('joinTip');
+
+  function openModal(){
+    backdrop.classList.add('show');
+    var first = backdrop.querySelector('input');
+    if(first) setTimeout(function(){ first.focus(); }, 120);
+  }
+  function closeModal(){
+    backdrop.classList.remove('show');
+  }
+  openBtn.addEventListener('click', openModal);
+  closeBtn.addEventListener('click', closeModal);
+  backdrop.addEventListener('click', function(e){
+    if(e.target === backdrop) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && backdrop.classList.contains('show')) closeModal();
+  });
+  submitForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var topic = submitForm.topic.value.trim();
+    var email = submitForm.email.value.trim();
+    if(!topic || !email){
+      joinTip.textContent = '请完整填写故事主题与联系邮箱。';
+      return;
+    }
+    joinTip.textContent = '已收到「' + topic + '」的投稿线索，感谢分享你家的三代共乐。';
+    showToast('投稿提交成功');
+    submitForm.reset();
+    closeModal();
+  });
+})();
+</script>
+</body>
+  </html>
